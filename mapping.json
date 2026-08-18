@@ -1,0 +1,23 @@
+[
+  {
+    "device": {
+      "serial": "WITHROBOT_Inc._oCam-5CRO-U_SN_3F93F004",
+      "index": 0
+    },
+    "mapping": {
+      "index": 0,
+      "role": "top"
+    }
+  },
+  {
+    "device": {
+      "serial": "WITHROBOT_Inc._oCam-5CRO-U_SN_2C25D127",
+      "index": 0
+    },
+    "mapping": {
+      "index": 1,
+      "role": "side",
+      "zones": [1, 2, 3, 4, 5]
+    }
+  }
+]
